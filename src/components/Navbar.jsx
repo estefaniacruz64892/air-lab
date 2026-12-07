@@ -1,3 +1,5 @@
+import ThemeToggle from "./ThemeToggle.jsx";
+
 const links = [
   { href: "#inicio", label: "Inicio" },
   { href: "#cursos", label: "Cursos" },
@@ -15,6 +17,7 @@ export default function Navbar() {
           ))}
         </ul>
       </nav>
+      <ThemeToggle />
     </header>
   );
 }
